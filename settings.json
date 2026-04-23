@@ -6,7 +6,7 @@
     "type": "offline"
   },
   "server": {
-    "ip": "dirtysmp001.aternos.me:30072",
+    "ip": "dirtysmp001.aternos.me",
     "port": 30072,
     "version": "",
     "try-creative": false
